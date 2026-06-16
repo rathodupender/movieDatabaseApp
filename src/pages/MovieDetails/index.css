@@ -1,0 +1,9 @@
+.movie-details-container {
+  padding: 16px;
+}
+
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+}

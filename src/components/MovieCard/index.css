@@ -1,0 +1,8 @@
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.movie-card img {
+  width: 200px;
+}
